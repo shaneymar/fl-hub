@@ -1,0 +1,7 @@
+body {
+  font-family: "Geist", sans-serif;
+}
+
+a, button{
+  cursor: pointer;
+}
